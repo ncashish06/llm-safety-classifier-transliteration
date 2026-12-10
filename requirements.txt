@@ -1,0 +1,10 @@
+# Colab already has torch; this only adds what is missing or too old.
+transformers>=4.56   # Qwen3 + the dtype= / logits_to_keep= arguments
+accelerate
+bitsandbytes          # only for --quant8 (ShieldGemma 9B on a T4)
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+openpyxl              # make_subset.py reads the annotation .xlsx
